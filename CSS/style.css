@@ -1,0 +1,50 @@
+.carrusel-personalizado {
+    max-width: 2000px;
+    margin: 20px auto;
+ }
+ .carrusel-personalizado img {
+    height: 1000px;
+ }
+ 
+.producto h1{
+text-align: center;
+}
+p{
+text-align: center;  
+}
+.contacto{
+height: 100vh;
+text-align: center;   
+}
+.footer {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   padding: 20px 40px;
+   background-color: #212529;
+   color: white;
+}
+.footer-links a {
+   color: white;
+   text-decoration: none;
+   margin-left: 20px;
+}
+.footer-links a:hover {
+   text-decoration: underline;
+}
+.piepagina {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #212529;
+    color: white;
+ }
+ .piepagina-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+ }
+ .piepagina-links a:hover {
+    text-decoration: underline;
+ }
